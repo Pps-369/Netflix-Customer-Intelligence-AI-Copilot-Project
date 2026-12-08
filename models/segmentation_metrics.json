@@ -1,0 +1,121 @@
+{
+  "k": 4,
+  "silhouette": 0.17528965713387554,
+  "k_table": [
+    {
+      "k": 2,
+      "inertia": 52594.44895982476,
+      "silhouette": 0.24749693282644286
+    },
+    {
+      "k": 3,
+      "inertia": 45094.023773045694,
+      "silhouette": 0.2583220729956822
+    },
+    {
+      "k": 4,
+      "inertia": 40569.83912022976,
+      "silhouette": 0.17528965713387554
+    },
+    {
+      "k": 5,
+      "inertia": 38014.5434629642,
+      "silhouette": 0.15182998688459431
+    },
+    {
+      "k": 6,
+      "inertia": 35506.47294236178,
+      "silhouette": 0.15891033248135367
+    },
+    {
+      "k": 7,
+      "inertia": 33198.63604810418,
+      "silhouette": 0.1610698763746113
+    },
+    {
+      "k": 8,
+      "inertia": 31444.96495840253,
+      "silhouette": 0.1634580345437342
+    },
+    {
+      "k": 9,
+      "inertia": 29940.682840896396,
+      "silhouette": 0.17249067591924042
+    },
+    {
+      "k": 10,
+      "inertia": 28675.29044907503,
+      "silhouette": 0.1719137445722821
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": 0,
+      "total_watch_minutes": 254.73,
+      "days_since_last_activity": 142.662,
+      "watch_minutes_last_90d": 3.857,
+      "monthly_price": 13.9,
+      "failed_payment_rate": 0.075,
+      "customer_tenure_days": 1411.096,
+      "support_ticket_count": 0.657,
+      "low_csat_tickets": 0.034,
+      "customers": 1487,
+      "share": 0.186,
+      "churn_rate": 0.334,
+      "avg_clv": 186.978,
+      "segment_name": "At-Risk Low-Engagement",
+      "description": "Customers who barely watched in the last 90 days, have been inactive for a long time and watch little. Churn rate 33%."
+    },
+    {
+      "segment_id": 1,
+      "total_watch_minutes": 438.354,
+      "days_since_last_activity": 24.272,
+      "watch_minutes_last_90d": 171.127,
+      "monthly_price": 18.176,
+      "failed_payment_rate": 0.049,
+      "customer_tenure_days": 1370.622,
+      "support_ticket_count": 0.611,
+      "low_csat_tickets": 0.0,
+      "customers": 3083,
+      "share": 0.385,
+      "churn_rate": 0.193,
+      "avg_clv": 236.608,
+      "segment_name": "Premium Regulars",
+      "description": "Customers who are on higher-priced plans, watched heavily in the last 90 days and had no poorly rated tickets. Churn rate 19%."
+    },
+    {
+      "segment_id": 2,
+      "total_watch_minutes": 435.397,
+      "days_since_last_activity": 24.823,
+      "watch_minutes_last_90d": 165.856,
+      "monthly_price": 7.138,
+      "failed_payment_rate": 0.08,
+      "customer_tenure_days": 1359.834,
+      "support_ticket_count": 0.634,
+      "low_csat_tickets": 0.0,
+      "customers": 2410,
+      "share": 0.301,
+      "churn_rate": 0.233,
+      "avg_clv": 88.677,
+      "segment_name": "Price-Sensitive Regulars",
+      "description": "Customers who are mostly on the Basic plan, watched heavily in the last 90 days and had no poorly rated tickets. Churn rate 23%."
+    },
+    {
+      "segment_id": 3,
+      "total_watch_minutes": 431.559,
+      "days_since_last_activity": 45.112,
+      "watch_minutes_last_90d": 135.954,
+      "monthly_price": 13.225,
+      "failed_payment_rate": 0.069,
+      "customer_tenure_days": 1379.179,
+      "support_ticket_count": 1.697,
+      "low_csat_tickets": 1.07,
+      "customers": 1020,
+      "share": 0.128,
+      "churn_rate": 0.331,
+      "avg_clv": 170.042,
+      "segment_name": "Support-Frustrated",
+      "description": "Customers who rated support poorly and contact support often. Churn rate 33%."
+    }
+  ]
+}

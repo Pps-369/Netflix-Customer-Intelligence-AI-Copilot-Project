@@ -1,0 +1,176 @@
+{
+  "model_name": "Logistic Regression",
+  "threshold": 0.19,
+  "high_threshold": 0.373359375,
+  "medium_threshold": 0.24890625,
+  "base_rate": 0.24890625,
+  "test_metrics": {
+    "threshold": 0.19,
+    "accuracy": 0.461875,
+    "precision": 0.29458740017746227,
+    "recall": 0.8341708542713567,
+    "f1": 0.43540983606557376,
+    "roc_auc": 0.6471542404200704,
+    "pr_auc": 0.3607422704650197,
+    "confusion_matrix": [
+      [
+        407,
+        795
+      ],
+      [
+        66,
+        332
+      ]
+    ]
+  },
+  "test_metrics_050": {
+    "threshold": 0.5,
+    "accuracy": 0.749375,
+    "precision": 0.44,
+    "recall": 0.02763819095477387,
+    "f1": 0.05200945626477541,
+    "roc_auc": 0.6471542404200704,
+    "pr_auc": 0.3607422704650197,
+    "confusion_matrix": [
+      [
+        1188,
+        14
+      ],
+      [
+        387,
+        11
+      ]
+    ]
+  },
+  "lift_top_decile": 1.658291457286432,
+  "economics": {
+    "offer_cost": 5.0,
+    "save_rate": 0.3,
+    "horizon_months": 6
+  },
+  "test_flagged": 1127,
+  "test_size": 1600,
+  "comparison": [
+    {
+      "model": "Random Forest",
+      "roc_auc": 0.6563524849779544,
+      "pr_auc": 0.36891412225045983,
+      "f1": 0.431264949030976,
+      "recall": 0.547380769306599,
+      "precision": 0.35588099086985525,
+      "roc_auc_std": 0.01488879876063528,
+      "seconds": 9.7,
+      "selected": false
+    },
+    {
+      "model": "Logistic Regression",
+      "roc_auc": 0.6547817141076576,
+      "pr_auc": 0.38145348762713627,
+      "f1": 0.4346108876882641,
+      "recall": 0.5982334733148006,
+      "precision": 0.3413408651089613,
+      "roc_auc_std": 0.01813646203367034,
+      "seconds": 1.8,
+      "selected": true
+    },
+    {
+      "model": "Gradient Boosting",
+      "roc_auc": 0.6419743850536298,
+      "pr_auc": 0.3692591625941123,
+      "f1": 0.40579389024486145,
+      "recall": 0.49403008615760735,
+      "precision": 0.344459036704324,
+      "roc_auc_std": 0.010715760448440814,
+      "seconds": 40.7,
+      "selected": false
+    },
+    {
+      "model": "XGBoost",
+      "roc_auc": 0.6415112890505851,
+      "pr_auc": 0.36568195500955225,
+      "f1": 0.40787736481516956,
+      "recall": 0.49779972792334537,
+      "precision": 0.34565058388794595,
+      "roc_auc_std": 0.007698524384306506,
+      "seconds": 20.2,
+      "selected": false
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "failed_payment_rate",
+      "importance": 0.0452290570991396,
+      "std": 0.008678182941629873
+    },
+    {
+      "feature": "active_months",
+      "importance": 0.027922892331875726,
+      "std": 0.003162627241928196
+    },
+    {
+      "feature": "avg_customer_satisfaction",
+      "importance": 0.019497236598968248,
+      "std": 0.00441432318497962
+    },
+    {
+      "feature": "customer_tenure_days",
+      "importance": 0.01747422637313023,
+      "std": 0.006199340177426843
+    },
+    {
+      "feature": "watch_minutes_last_30d",
+      "importance": 0.008482512395588615,
+      "std": 0.004978619086252116
+    },
+    {
+      "feature": "watch_minutes_last_90d",
+      "importance": 0.007642204366257288,
+      "std": 0.004448331513634944
+    },
+    {
+      "feature": "support_ticket_count",
+      "importance": 0.0072019832941746745,
+      "std": 0.0027550846723771462
+    },
+    {
+      "feature": "monthly_watch_time_trend",
+      "importance": 0.005720783618592162,
+      "std": 0.006329264058373632
+    },
+    {
+      "feature": "auto_renew",
+      "importance": 0.0046497044289667945,
+      "std": 0.000996089374644768
+    },
+    {
+      "feature": "recent_vs_prior_ratio",
+      "importance": 0.004336992784220594,
+      "std": 0.001374886478710331
+    },
+    {
+      "feature": "distinct_devices",
+      "importance": 0.0027562939489460757,
+      "std": 0.0005929281132211936
+    },
+    {
+      "feature": "avg_resolution_hours",
+      "importance": 0.002084047525480992,
+      "std": 0.0017749366758670227
+    },
+    {
+      "feature": "plan_changes",
+      "importance": 0.0020409869647740166,
+      "std": 0.0007360849291409759
+    },
+    {
+      "feature": "feedback_count",
+      "importance": 0.002000852849940249,
+      "std": 0.000424260299796165
+    },
+    {
+      "feature": "gender",
+      "importance": 0.001950685206398095,
+      "std": 0.0008852427443869562
+    }
+  ]
+}

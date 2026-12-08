@@ -1,0 +1,23 @@
+[
+  {
+    "framing": "A. Snapshot (used)",
+    "cv_roc_auc": 0.6647,
+    "std": 0.0128,
+    "churner_minutes_last_60d": 70.1226,
+    "active_minutes_last_60d": 119.2792
+  },
+  {
+    "framing": "B. Cut at churn date",
+    "cv_roc_auc": 0.7003,
+    "std": 0.0097,
+    "churner_minutes_last_60d": 68.8202,
+    "active_minutes_last_60d": 118.1915
+  },
+  {
+    "framing": "C. Matched calendar cut-offs",
+    "cv_roc_auc": 0.6131,
+    "std": 0.0136,
+    "churner_minutes_last_60d": 68.8202,
+    "active_minutes_last_60d": 64.7437
+  }
+]

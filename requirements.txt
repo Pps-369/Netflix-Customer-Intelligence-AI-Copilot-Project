@@ -1,0 +1,29 @@
+# Core
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+scipy>=1.10
+joblib>=1.3
+matplotlib>=3.7
+seaborn>=0.12
+tabulate>=0.9
+requests>=2.31
+python-dotenv>=1.0
+
+# App
+streamlit>=1.37
+plotly>=5.18
+
+# PostgreSQL
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+
+# Optional upgrades (the code falls back gracefully without them)
+xgboost>=2.0             # extra candidate model for churn and CLV
+shap>=0.44               # SHAP explanations for tree models
+# faiss-cpu>=1.7             # optional vector store for RAG (NumPy fallback is used)
+# sentence-transformers>=2.2   # semantic embeddings for RAG (TF-IDF otherwise; ~100 MB model download)
+
+# Development
+pytest>=7.4
+jupyter>=1.0
